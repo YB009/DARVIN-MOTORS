@@ -1,102 +1,196 @@
+<!-- Hero Section -->
 <section class="hero" id="home">
-  <div class="hero-text">
-    <h1 class="hero-title">DARVIN MOTORS</h1>
-    <p>EV Repairs • MOTs • Diagnostics • Servicing</p>
-    <a href="#booking" class="btn">Book Now</a>
+  <div class="hero-background"></div>
+  <div class="hero-content">
+    <h1 class="hero-title animate-fade-in">DARVIN MOTORS</h1>
+    <p class="hero-subtitle animate-fade-in-delay">Professional EV Repairs • MOTs • Diagnostics • Servicing</p>
+    <a href="#booking" class="btn btn-primary animate-fade-in-delay-2">Book Your Service</a>
   </div>
-  <div class="hero-img"></div>
 </section>
 
+<!-- Services Section -->
 <section id="services" class="section">
-  <h2>Services & Pricing</h2>
-  <div class="cards">
-    <div class="card">
-      EV Repairs & Maintenance<br><strong>From £120</strong>
-    </div>
-    <div class="card">
-      Diagnostics & Fault Code Reading<br><strong>£40</strong>
-    </div>
-    <div class="card">
-      MOT Test<br><strong>£55</strong>
-    </div>
-    <div class="card">
-      Battery Health Report<br><strong>£30</strong>
-    </div>
-    <div class="card">
-      Full Service (incl. fluid top-up)<br><strong>£180</strong>
+  <div class="container">
+    <h2 class="section-title">Our Services</h2>
+    <div class="services-grid">
+      <div class="service-card">
+        <h3>EV Repairs & Maintenance</h3>
+        <p>Expert electric vehicle diagnostics and repair services with the latest equipment and certified technicians.</p>
+        <span class="price">From £120</span>
+        <a href="#booking" class="btn btn-secondary">Book Now</a>
+      </div>
+      <div class="service-card">
+        <h3>MOT Testing</h3>
+        <p>Comprehensive MOT testing for all vehicle types with quick turnaround and detailed reports.</p>
+        <span class="price">£55</span>
+        <a href="#booking" class="btn btn-secondary">Book Now</a>
+      </div>
+      <div class="service-card">
+        <h3>Diagnostics & Fault Reading</h3>
+        <p>Advanced diagnostic services to identify and resolve complex vehicle issues efficiently.</p>
+        <span class="price">£40</span>
+        <a href="#booking" class="btn btn-secondary">Book Now</a>
+      </div>
     </div>
   </div>
 </section>
 
-<section id="booking" class="section">
-  <h2>Book Your Appointment</h2>
-  <form>
-    <input type="text" placeholder="Full Name" required>
-    <input type="tel" placeholder="Phone Number" required>
-    <input type="email" placeholder="Email Address" required>
-    <select required>
-      <option value="">Select Service</option>
-      <option>EV Repair</option>
-      <option>MOT Test</option>
-      <option>Diagnostic Check</option>
-      <option>Battery Health Report</option>
-      <option>Full Service</option>
-    </select>
-    <button type="submit" class="btn">Submit</button>
-  </form>
+<!-- About Section -->
+<section class="section bg-light">
+  <div class="container">
+    <div class="about-content">
+      <img src="/images/aboutus.png" alt="About Darvin Motors" class="about-image">
+    </div>
+  </div>
 </section>
 
-<section id="hours" class="section dark">
-  <h2>Opening Hours</h2>
-  <p>Mondays – Fridays: 9am – 5pm</p>
-  <p>Saturdays: Closed</p>
-  <p>Sundays: Closed</p>
+<!-- Features Section -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Why Choose Darvin Motors</h2>
+    <div class="features-container">
+      <div class="feature-item">
+        <div class="feature-icon">🔧</div>
+        <div class="feature-content">
+          <h3>Expert Technicians</h3>
+          <p>Our certified team has extensive experience with both traditional and electric vehicles.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">⚡</div>
+        <div class="feature-content">
+          <h3>EV Specialists</h3>
+          <p>Specialized in electric vehicle maintenance and repair with the latest diagnostic tools.</p>
+        </div>
+      </div>
+      <div class="feature-item">
+        <div class="feature-icon">💰</div>
+        <div class="feature-content">
+          <h3>Competitive Pricing</h3>
+          <p>Transparent pricing with no hidden costs and competitive rates for all services.</p>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
 
+<!-- Gallery Section -->
+<section class="section bg-light">
+  <div class="container">
+    <h2 class="section-title">Our Workshop</h2>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="/images/workshop1.jpg" alt="Workshop Interior" onerror="this.style.background='#f0f0f0'">
+      </div>
+      <div class="gallery-item">
+        <img src="/images/workshop2.jpg" alt="Diagnostic Equipment" onerror="this.style.background='#f0f0f0'">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA Section -->
+<section class="section">
+  <div class="container">
+    <h2 class="section-title">Ready to Get Started?</h2>
+    <div class="cta-buttons">
+      <a href="#booking" class="btn btn-outline">Book Appointment</a>
+    </div>
+    <p class="cta-text">Contact us today for professional automotive services you can trust.</p>
+  </div>
+</section>
+
+<!-- Reviews Section -->
+<section class="section bg-light">
+  <div class="container">
+    <h2 class="section-title">Customer Reviews</h2>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Excellent service all round. John was helpful and solved a problem that other garages could not or would not! Would definitely recommend."</p>
+        <div class="review-author">
+          <div class="author-avatar">👤</div>
+          <span class="author-name">— Duncan Blake (3 months ago)</span>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Absolutely no complaints. Booked in for MOT, dropped car off and had it back within the hour. John seems like a sound bloke. Be back next year."</p>
+        <div class="review-author">
+          <div class="author-avatar">👤</div>
+          <span class="author-name">— Dylan Walker (a year ago)</span>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"Have use Darvins for years John a great man l always recommend him to everyone that asks for a good garage. Top Class Service."</p>
+        <div class="review-author">
+          <div class="author-avatar">👤</div>
+          <span class="author-name">— William Robson (8 months ago)</span>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"John is an absolute top guy and when my oil change sprung a small leak from the sump plug he fixed it right away. Always approachable and really has extensive knowledge about motors. Had MOT here as well. Handy right next to St Peters Metro station. Five star service all the way. I won't go anywhere else."</p>
+        <div class="review-author">
+          <div class="author-avatar">👤</div>
+          <span class="author-name">— A. B (2 years ago)</span>
+        </div>
+      </div>
+      <div class="review-card">
+        <span class="stars">★★★★★</span>
+        <p>"I had a problem with my van and took it here for repair....I have found the business to be very knowledgeable for petrol and diesel vehicles alike and at a reasonable cost compared to most dealerships."</p>
+        <div class="review-author">
+          <div class="author-avatar">👤</div>
+          <span class="author-name">— Malcolm R (11 years ago)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Booking Section -->
+<section id="booking" class="section bg-light">
+  <div class="container">
+    <h2 class="section-title">Book Your Appointment</h2>
+    <form class="booking-form">
+      <div class="form-row">
+        <input type="text" placeholder="Full Name" required>
+        <input type="tel" placeholder="Phone Number" required>
+      </div>
+      <div class="form-row">
+        <input type="email" placeholder="Email Address" required>
+        <select required>
+          <option value="">Select Service</option>
+          <option>EV Repair</option>
+          <option>MOT Test</option>
+          <option>Diagnostic Check</option>
+          <option>Battery Health Report</option>
+          <option>Full Service</option>
+        </select>
+      </div>
+      <button type="submit" class="btn btn-primary">Submit Booking</button>
+    </form>
+  </div>
+</section>
+
+<!-- Location Section -->
 <section id="location" class="section">
-  <h2>Our Location</h2>
-  <div class="map-container">
-    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2292.964393137469!2d-1.3877516!3d54.9118849!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487e667d27de4a09%3A0x6e9d815560b85464!2sDarvin%20Motors!5e0!3m2!1sen!2suk!4v1710000000000!5m2!1sen!2suk" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Darvin Motors Location"></iframe>
+  <div class="container">
+    <h2 class="section-title">Find Us</h2>
+    <div class="map-container">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2292.964393137469!2d-1.3877516!3d54.9118849!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487e667d27de4a09%3A0x6e9d815560b85464!2sDarvin%20Motors!5e0!3m2!1sen!2suk!4v1710000000000!5m2!1sen!2suk" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Darvin Motors Location"></iframe>
+    </div>
   </div>
 </section>
 
-<section id="reviews" class="section dark">
-  <h2>Customer Reviews</h2>
-  <div class="reviews-slider">
-    <div class="review-card">
-      <span class="stars">★★★★★</span>
-      <p>Excellent service all round<br>John was helpful and solved a problem that other garages could not or would not!<br>Would definitely recommend</p>
-      <span>— Duncan Blake (3 months ago)</span>
-    </div>
-    <div class="review-card">
-      <span class="stars">★★★★★</span>
-      <p>Absolutely no complaints. Booked in for MOT, dropped car off and had it back within the hour. John seems like a sound bloke. Be back next year</p>
-      <span>— Dylan Walker (a year ago)</span>
-    </div>
-    <div class="review-card">
-      <span class="stars">★★★★★</span>
-      <p>Have use Darvins for years John a great man l always recommend him to everyone that asks for a good garage<br>Top Class Service</p>
-      <span>— William Robson (8 months ago)</span>
-    </div>
-    <div class="review-card">
-      <span class="stars">★★★★★</span>
-      <p>John is an absolute top guy and when my oil change sprung a small leak from the sump plug he fixed it right away. Always approachable and really has extensive knowledge about motors. Had MOT here as well. Handy right next to St Peters Metro station. Five star service all the way. I won't go anywhere else</p>
-      <span>— A. B (2 years ago)</span>
-    </div>
-    <div class="review-card">
-      <span class="stars">★★★★★</span>
-      <p>I had a problem with my van and took it here for repair....I have found the business to be very knowledgeable for petrol and diesel vehicles alike and at a reasonable cost compared to most dealerships.</p>
-      <span>— Malcolm R (11 years ago)</span>
+<!-- Contact Section -->
+<section id="contact" class="section bg-light">
+  <div class="container">
+    <h2 class="section-title">Contact Us</h2>
+    <div class="contact-info">
+      <p>📞 <a href="tel:+441915679026">+44 191 567 9026</a></p>
+      <p>📍 Located near St Peters Metro Station</p>
     </div>
   </div>
-  <div class="slider-controls">
-    <button onclick="slideReviews('prev')" class="btn">&#8592; Prev</button>
-    <button onclick="slideReviews('next')" class="btn">Next &#8594;</button>
-  </div>
-  <div class="slider-dots"></div>
-</section>
-
-<section id="contact" class="section">
-  <h2>Contact Us</h2>
-  <p>📞 <a href="tel:+441915679026">+44 191 567 9026</a></p>
 </section>
